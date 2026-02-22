@@ -1,8 +1,7 @@
 # House of Houses
 
-HoH is a Eurorack module builder rooted in Belgian electronic music heritage.
-We design analog and digital synthesizer modules named after tracks from
-Bonzai Records and Cherry Moon Trax: the labels and artists that shaped
+HoH is a Eurorack builder rooted in Belgian electronic music heritage.
+We design analog and digital synthesizer modules named after tracks that shaped
 Belgian rave culture in the early 90s.
 
 ## Where the name comes from
@@ -14,8 +13,7 @@ making electronic music: a house that makes houses.
 
 ## What we build
 
-Eurorack synthesizer modules. Each module is named after an iconic track from
-the Bonzai Records and Cherry Moon Trax catalog. The name isn't random: it
+Eurorack modules. Each module is named after an iconic track. The name isn't random: it
 reflects what the module does.
 
 | Module | Function | Named after |
@@ -40,15 +38,9 @@ house with boarded-up windows. On the physical panels, LEDs behind the PCB
 shine through the gaps in the window boards, indicating signal activity.
 Different modules use different LED colours.
 
-The full brand mark is two houses flanking a circle: H o H.
 
 ## Repository structure
 
 This repo holds the umbrella documentation. Each module gets its own
 repository containing schematics, PCB files, firmware (where applicable),
 and build documentation.
-
-## Background
-
-HoH is a one-person operation based in Belgium, building modules as a labour
-of love for the Eurorack community and the music that started it all.
