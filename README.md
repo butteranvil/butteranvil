@@ -1,7 +1,7 @@
 # Butter Anvil
 
 <p align="center">
-  <img src="brand/butter-anvil/butter-anvil-github.png" alt="Butter Anvil logo: a melting golden anvil" width="260">
+  <img src="logos/butter-anvil-github.png" alt="Butter Anvil logo: a melting golden anvil" width="260">
 </p>
 
 Butter Anvil is a Eurorack builder from Belgium.
@@ -36,7 +36,7 @@ Cherrymoon Trax. That name now belongs to a module.
 ## Logo
 
 The logo is a golden anvil that melts like butter. The files are in
-[`brand/butter-anvil`](brand/butter-anvil):
+[`logos`](logos):
 
 - `butter-anvil-colour`: web, print and stickers
 - `butter-anvil-gold`: one colour, for gold on black PCB panels
