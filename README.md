@@ -1,15 +1,12 @@
-# House of Houses
+# Butter Anvil
 
-HoH is a Eurorack builder rooted in Belgian electronic music heritage.
+<p align="center">
+  <img src="brand/butter-anvil/butter-anvil-github.png" alt="Butter Anvil logo: a melting golden anvil" width="260">
+</p>
+
+Butter Anvil is a Eurorack builder from Belgium.
 We design analog and digital synthesizer modules named after tracks that shaped
 Belgian rave culture in the early 90s.
-
-## Where the name comes from
-
-"The House of House" is a track by Cherrymoon Trax, released on Bonzai
-Records in 1993. It's one of the defining records of the Belgian hard trance
-and rave scene. The name felt right for a project that builds tools for
-making electronic music: a house that makes houses.
 
 ## What we build
 
@@ -31,13 +28,19 @@ reflects what the module does.
 | Animals | Noise / random | Yves Deruyter (1991) |
 | La Rocca | Stereo output / headphone amp | La Rocca, Lier |
 
-## Visual identity
+## House of Houses
 
-Every module panel carries a small haunted house silhouette: an abandoned
-house with boarded-up windows. On the physical panels, LEDs behind the PCB
-shine through the gaps in the window boards, indicating signal activity.
-Different modules use different LED colours.
+This project started out as House of Houses, after "The House of House" by
+Cherrymoon Trax. That name now belongs to a module.
 
+## Logo
+
+The logo is a golden anvil that melts like butter. The files are in
+[`brand/butter-anvil`](brand/butter-anvil):
+
+- `butter-anvil-colour`: web, print and stickers
+- `butter-anvil-gold`: one colour, for gold on black PCB panels
+- `butter-anvil-github`: square version for profile pictures
 
 ## Repository structure
 
