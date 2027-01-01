@@ -48,3 +48,8 @@ The logo is a golden anvil that melts like butter. The files are in
 This repo holds the umbrella documentation. Each module gets its own
 repository containing schematics, PCB files, firmware (where applicable),
 and build documentation.
+
+## License
+
+The Butter Anvil name, logo and texts in this repo are [all rights reserved](LICENSE). Module
+repositories have their own licences: see the README of each one.
