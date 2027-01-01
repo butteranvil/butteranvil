@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 Public GitHub profile README and logos for Butter Anvil, a Eurorack builder from Belgium.
 
