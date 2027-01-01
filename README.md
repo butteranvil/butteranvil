@@ -15,7 +15,7 @@ reflects what the module does.
 
 | Module | Function | Named after |
 |---|---|---|
-| [House of Houses](https://github.com/butteranvil/house-of-houses) | Raw riff voice (concept) | Cherrymoon Trax, "The House Of House" (1994) |
+| House of Houses | Raw riff voice (concept) | Cherrymoon Trax, "The House Of House" (1994) |
 | The First Rebirth | Complex oscillator | Jones & Stephenson (1993) |
 | Calling Earth | Resonant filter | Yves Deruyter (1994) |
 | Conflictation | Step sequencer | Cherrymoon Trax III (1995) |
@@ -32,8 +32,7 @@ reflects what the module does.
 ## House of Houses
 
 This project started out as House of Houses, after "The House of House" by
-Cherrymoon Trax. That name now belongs to
-[a module](https://github.com/butteranvil/house-of-houses).
+Cherrymoon Trax. That name now belongs to a module.
 
 ## Logo
 
